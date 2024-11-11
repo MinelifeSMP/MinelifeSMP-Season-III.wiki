@@ -17,7 +17,7 @@
 | Index  | Coordinates | Description |
 | -------| ------------- | ------------- |
 | post | ~ ~ ~ | Postbox Switch |
-| 00001 | ? | ? |
+| 00001 | 656 78 621 | Puffy205 Base |
 | 00002 | ? | ? |
 | 00003 | ? | ? |
 
